@@ -1,0 +1,1046 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'PingFang SC'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;The Backburner | Hockessin Competitive Microsite&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Modern American fine dining in Hockessin, DE. 90-day competitive plan to win share from Red Fire Grill and William &amp; Mary." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta property="og:title" content="The Backburner | Modern Fine Dining in Hockessin" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta property="og:description" content="Seasonal plates, refined cocktails, private events, and a 90-day marketing sprint." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta property="og:type" content="website" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="theme-color" content="#000000" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Minimal, embedded Tailwind-like CSS (no CDN needed) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg:#000;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel: rgba(255,255,255,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel-2: rgba(0,0,0,0.4);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border: rgba(255,255,255,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border-2: rgba(255,255,255,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-dim: rgba(255,255,255,0.75);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-dimmer: rgba(255,255,255,0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--orange: #f97316;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--orange-2:#fb923c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--green:#86efac;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--red:#fca5a5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius-xl: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius-2xl: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow: 0 12px 40px rgba(0,0,0,0.35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-synthesis: style;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color-scheme: dark;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";scroll-behavior:smooth;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a{color:inherit;text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container{max-width:1100px;margin:0 auto;padding:0 16px;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section{padding:64px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:640px){.section{padding:72px 0}.container{padding:0 24px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:1024px){.container{padding:0 32px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{display:grid;gap:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-2{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-3{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-4{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:768px){.grid-2{grid-template-columns:1fr 1fr}.grid-4{grid-template-columns:1fr 1fr}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:1024px){.grid-3{grid-template-columns:1fr 1fr 1fr}.grid-4{grid-template-columns:1fr 1fr 1fr 1fr}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:var(--panel);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:var(--radius-2xl);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow:var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-flex;align-items:center;gap:6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:6px 10px;border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size:12px;color:rgba(255,255,255,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(6px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space:nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:640px){.pill{font-size:14px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-flex;align-items:center;justify-content:center;gap:8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px 18px;border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight:700;border:1px solid transparent;cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition:0.2s ease; text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary{background:var(--orange);color:#000;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary:hover{background:var(--orange-2)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-ghost{background:rgba(255,255,255,0.08);border-color:var(--border-2)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-ghost:hover{background:rgba(255,255,255,0.12)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-outline{background:rgba(255,255,255,0.08);border-color:rgba(249,115,22,0.6)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-outline:hover{background:rgba(255,255,255,0.12)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.h1{font-size:38px;line-height:1.1;font-weight:800;letter-spacing:-0.02em}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:640px){.h1{font-size:48px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:1024px){.h1{font-size:60px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.h2{font-size:28px;font-weight:800}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:640px){.h2{font-size:36px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.h3{font-size:22px;font-weight:800}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:640px){.h3{font-size:28px}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted{color:var(--text-dimmer)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted-2{color:var(--text-dim)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.small{font-size:13px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.input, .select, .textarea{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width:100%;padding:10px 12px;border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:var(--panel-2);border:1px solid rgba(255,255,255,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:#fff;font-size:14px;outline:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.textarea{min-height:90px;resize:vertical}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.label{font-size:12px;color:rgba(255,255,255,0.7)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.timeline-item{position:relative;padding-left:40px;padding-bottom:36px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.timeline-line{position:absolute;left:8px;top:0;bottom:0;width:1px;background:linear-gradient(180deg, rgba(251,146,60,0.7), rgba(255,255,255,0.08), transparent)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.timeline-dot{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:absolute;left:0;top:0;background:var(--orange);border-radius:999px;padding:3px</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.timeline-dot::after{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content:"";display:block;width:10px;height:10px;border-radius:999px;background:#000;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.header{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:sticky;top:0;z-index:50;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(0,0,0,0.65);backdrop-filter:blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom:1px solid var(--border);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:none;gap:18px;font-size:13px;color:rgba(255,255,255,0.8)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav a:hover{color:#fff}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:768px){.nav{display:flex}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.toggle{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-flex;background:rgba(255,255,255,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid var(--border);padding:4px;border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.toggle button{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:6px 10px;border-radius:9px;border:0;background:transparent;color:rgba(255,255,255,0.7);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor:pointer;font-size:13px;font-weight:700</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.toggle button.active{background:rgba(255,255,255,0.12);color:#fff}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bg-radials{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:fixed;inset:0;z-index:-10;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(60% 60% at 50% 0%, rgba(255,115,0,0.25), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(40% 50% at 80% 20%, rgba(255,255,255,0.08), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(50% 70% at 20% 40%, rgba(255,60,0,0.12), transparent 60%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fade-up{opacity:0;transform:translateY(10px);transition:0.7s ease}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fade-up.in{opacity:1;transform:translateY(0)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer{border-top:1px solid var(--border);padding:40px 0;margin-top:22px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.success{color:var(--green);font-size:12px;margin-top:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.error{color:var(--red);font-size:12px;margin-top:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hide{display:none !important}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Schema --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script type="application/ld+json" id="schema-json"&gt;&lt;/script&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="bg-radials" aria-hidden="true"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header class="header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container" style="display:flex;align-items:center;justify-content:space-between;padding:10px 16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;align-items:center;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">🔥</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;"&gt;The Backburner&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small muted"&gt;Hockessin Competitive Plan&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;nav class="nav" aria-label="Primary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#positioning"&gt;Positioning&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#battle"&gt;Battle Plan&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#content"&gt;Content Engine&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#calendar"&gt;30-Day Calendar&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#ads"&gt;Ad Concepts&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#conversion"&gt;Conversion&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#visit"&gt;Map &amp; Directions&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#events"&gt;Private Events&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#metrics"&gt;KPIs&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#launch"&gt;Launch&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="toggle" role="tablist" aria-label="Detail level"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="mode-exec" class="active" role="tab" aria-selected="true"&gt;Executive&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="mode-deep" role="tab" aria-selected="false"&gt;Deep Dive&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- HERO --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="home" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container grid grid-2" style="align-items:center;gap:28px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="h1"&gt;The Backburner wins Hockessin&lt;br/&gt;with Modern American Fine Dining.&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="phase-v1" style="margin-top:14px;font-size:18px;color:var(--text-dim);max-width:720px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Win share from Red Fire Grill and William &amp; Mary by owning modern American craft + refined energy.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="phase-v2" style="margin-top:8px;color:var(--text-dimmer);max-width:720px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Backburner becomes the default for date night, occasions, and business dinners in Hockessin.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="pill"&gt;<span class="s1">📍</span> Hockessin, DE 19707&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="pill"&gt;<span class="s1">🎶</span> Weekend vibe + features&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="pill"&gt;Chef Seasonal Drops&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="pill"&gt;Private Dining&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:22px;display:flex;flex-direction:column;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn btn-primary" href="#launch"&gt;Start 90-Day Campaign <span class="s1">➡️</span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn btn-ghost" href="#battle"&gt;View Competitive Plan&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="btn btn-outline" href="#visit"&gt;Get Directions <span class="s1">➡️</span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="fade-up" style="position:relative;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="position:absolute;inset:-12px;background:linear-gradient(45deg, rgba(249,115,22,0.2), rgba(255,255,255,0.05), transparent);filter:blur(30px);border-radius:30px;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="position:relative;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small muted"&gt;Primary Positioning&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:6px;font-size:26px;font-weight:800;"&gt;“Hockessin’s Modern Fine-Dining Choice”&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:8px;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Elevated American plates, refined bar program, and warm hospitality — premium without pretension.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="grid grid-2" style="margin-top:14px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card" style="background:var(--panel-2);padding:12px;border-radius:12px;"&gt;Hockessin’s modern upscale-casual American destination.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card" style="background:var(--panel-2);padding:12px;border-radius:12px;"&gt;Elevated dining without the stiffness — warm, contemporary, confident.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card" style="background:var(--panel-2);padding:12px;border-radius:12px;"&gt;Chef-driven seasonal plates and a refined bar program.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="card" style="background:var(--panel-2);padding:12px;border-radius:12px;"&gt;A top-tier date-night and occasion experience close to home.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- POSITIONING --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="positioning" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Strategic Positioning vs. Red Fire Grill &amp; William &amp; Mary&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:740px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>All three play upscale-casual American. Backburner wins by owning modern craft, bar culture, and refined energy.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;<span class="s1">✨</span> Share-Steal Plan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-4" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">🔥</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Modern American Craft&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Seasonal, chef-forward cooking and polished plating that feels current — not old-school.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">✨</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Refined, Not Formal&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Upscale atmosphere with approachable energy. Perfect for date night and business dinners.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">🍸</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Bar &amp; Cocktail Culture&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Lead with signature cocktails and wine moments to pull younger and social diners away from competitors.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">📅</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Occasion + Private Dining&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Own celebrations in Hockessin with clear private-event packages and modern service.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-2" style="margin-top:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:18px;"&gt;<span class="s1">📣</span> What Backburner Should Say&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul style="margin-top:8px;line-height:1.6;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• “Modern American fine dining for Hockessin.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• “Chef-driven seasonal plates + refined cocktails.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• “The upscale night out that feels easy.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• “Where occasions feel special, not stiff.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:18px;"&gt;<span class="s1">🎯</span> What Backburner Must Avoid&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul style="margin-top:8px;line-height:1.6;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Generic “great food, great service.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Competing on old-school traditionalism.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Heavy, dated visuals.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Quiet, formal tone.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- BATTLE PLAN --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="battle" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="h2"&gt;The 90-Day Competitive Battle Plan&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Win attention fast, differentiate through modern craft, and convert into loyalty + private events.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="timeline-line"&gt;&lt;/div&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Weeks 1–4&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:20px;"&gt;Awareness Surge&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul style="margin-top:8px;line-height:1.7;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Google Business Profile refresh + 2 posts/week&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> 4–5 Reels/week: seasonal plates, cocktails, dining-room energy&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Invite local micro-influencers for tasting nights&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Search + social ads for “fine dining Hockessin / date night / private dining”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="timeline-line"&gt;&lt;/div&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Weeks 4–8&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:20px;"&gt;Experience Differentiation&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul style="margin-top:8px;line-height:1.7;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Monthly seasonal feature drops + cocktail pairings&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Launch “Chef’s Table” or pairing dinners&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Partner with local luxury brands &amp; realtors&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> UGC flywheel: guests tag Backburner to be featured&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="timeline-line"&gt;&lt;/div&gt;&lt;div class="timeline-dot"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Weeks 8–12&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:20px;"&gt;Conversion &amp; Loyalty Capture&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul style="margin-top:8px;line-height:1.7;color:var(--text-dim);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Retarget diners who visited competitor pages&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Priority Guest Club perks + birthday/anniversary hooks&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Review sprint to outrun competitors in fresh 5<span class="s2">★</span> volume&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;li&gt;<span class="s1">✅</span> Private-event lead gen from form + retargeting&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- CONTENT ENGINE --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="content" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Always-On Content Engine&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Win Hockessin feeds with refined, modern visuals and consistent chef storytelling.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;<span class="s1">🎥</span> Reels First&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-4" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;"&gt;Seasonal Plates&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Chef specials &amp; market features&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Plating close-ups&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• “Why this dish” storytelling&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;"&gt;Cocktail &amp; Wine&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Signature pours&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Bar-top vibe&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Pairing nights &amp; limited drops&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;"&gt;Tonight at Backburner&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Dining room &amp; patio energy&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Date-night scenes&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Guest celebrations&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;"&gt;Occasions &amp; Events&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Private dining showcases&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Birthday/anniversary moments&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Corporate dinner highlights&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- CALENDAR --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="calendar" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;30-Day Content Calendar&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>A month-one sprint to out-post and out-modernize both competitors.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;4-Week Sprint&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-2" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;"&gt;Week 1: Re-introduce Backburner (Modern + Local)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;5 posts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.7;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Reel: chef plating seasonal feature&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Carousel: dining room vibe + signature dishes&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Story: “Tonight at Backburner” reservation CTA&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Post: cocktail spotlight + bar scene&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• UGC repost + review ask&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;"&gt;Week 2: Date Night &amp; Occasions&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;5 posts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.7;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Reel: date-night table + dessert finish&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Photo: anniversary/birthday celebration&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Story poll: choose next seasonal entrée&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Chef clip: behind-the-scenes prep&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Weekend vibe montage&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;"&gt;Week 3: Bar Program + Pairings&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;5 posts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.7;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Reel: signature cocktail pour&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Photo: wine pairing with feature&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Story: pairing night countdown&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Post: bartender intro&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Short guest testimonial&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;align-items:center;justify-content:space-between;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;"&gt;Week 4: Scarcity Drop + Private Events Push&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;5 posts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:8px;line-height:1.7;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Reel: limited-edition seasonal dish&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Carousel: private events CTA&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Story: event lead CTA&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Photo: date-night dining room&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Partner post with local business&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- ADS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="ads" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Sample Ad Creatives &amp; Copy&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>High-intent ads to steal “fine dining / date night / celebration” demand in Hockessin.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;<span class="s1">📣</span> Ready for Meta + Google&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-2" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small muted"&gt;Creative Angle&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:20px;margin-top:4px;"&gt;Modern Date Night in Hockessin&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:6px;font-weight:700;"&gt;Hook: Your new favorite upscale night out.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:6px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Skip the predictable. Backburner serves modern American plates, a refined bar, and a warm, contemporary vibe — perfect for date night.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;CTA: Reserve for this weekend&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;IG/FB Reels • Google Search&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small muted"&gt;Creative Angle&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:20px;margin-top:4px;"&gt;Chef’s Seasonal Feature&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:6px;font-weight:700;"&gt;Hook: Only here this month.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:6px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>A limited seasonal plate built around fresh market ingredients. Book now before it’s gone.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;CTA: See the feature&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Google Search • Instagram&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small muted"&gt;Creative Angle&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:20px;margin-top:4px;"&gt;Private Dining &amp; Celebrations&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:6px;font-weight:700;"&gt;Hook: Celebrate in style close to home.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted-2 small" style="margin-top:6px;line-height:1.6;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Birthdays, corporate dinners, rehearsal nights — private dining with a chef-driven menu.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;CTA: Request event info&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="pill"&gt;Meta Lead Ads • Google Maps&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- CONVERSION --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="conversion" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Conversion Engine&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Turn attention into reservations, loyalty sign-ups, and repeat visits.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;High-Intent CTAs&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-3" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">📅</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Reserve a Table&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="small muted-2"&gt;Direct booking online.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a id="reserve-now" class="btn btn-primary" style="margin-top:12px;width:100%;" href="https://thebackburner.com/" target="_blank" rel="noopener"&gt;Reserve Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">⭐</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Priority Guest Club&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="small muted-2"&gt;6th-visit reward, birthday perks, early access to seasonal drops.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:12px;display:grid;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="club-email" class="input" type="email" placeholder="Email address" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="club-phone" class="input" type="tel" placeholder="Mobile (optional for SMS perks)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="club-submit" class="btn btn-ghost" type="button"&gt;Join the Club&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="club-msg" class="small"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;gap:10px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="background:rgba(255,255,255,0.1);padding:8px;border-radius:12px;"&gt;<span class="s1">📣</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;font-size:18px;"&gt;This Week at Backburner&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="small muted-2"&gt;Seasonal plates, bar moments, occasion dining — updated weekly.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted-2 small" style="margin-top:10px;line-height:1.7;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Thu: Chef’s seasonal feature&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Fri: Date-night dining room energy&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Sat: Cocktail pairing spotlight&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;• Sun: Private dining showcases&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- VISIT --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="visit" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Find The Backburner&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Embedded map is disabled to avoid google.com popups — tap for directions.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;<span class="s1">📍</span> Hockessin, DE 19707&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-2" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="display:grid;place-items:center;background:var(--panel-2);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="text-align:center;padding:12px 18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:18px;"&gt;<span class="s1">📍</span> The Backburner&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a id="directions-top" class="btn btn-primary" style="margin-top:10px" target="_blank" rel="noopener"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Open in Google Maps <span class="s1">➡️</span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card" style="background:var(--panel-2);border-radius:12px;padding:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;"&gt;Address&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="muted-2 small"&gt;Hockessin, DE 19707&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card" style="margin-top:10px;background:var(--panel-2);border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:space-between;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style="font-weight:800;"&gt;Phone&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="muted-2 small"&gt;(302) 000-0000&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;<span class="s1">📞</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a id="directions-bottom" class="btn btn-primary" target="_blank" rel="noopener"&gt;Open in Google Maps <span class="s1">➡️</span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a id="reserve-2" class="btn btn-ghost" href="https://thebackburner.com/" target="_blank" rel="noopener"&gt;Reserve Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- EVENTS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="events" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="h2"&gt;Book a Private Event&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Host birthdays, corporate dinners, rehearsal nights, and celebrations with modern fine-dining energy.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="pill"&gt;<span class="s1">🏛️</span> Events &amp; Buyouts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;form id="events-form" novalidate&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="font-weight:800;font-size:18px;"&gt;Event Inquiry Form&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;!-- Honeypot --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input id="events-website" class="hide" tabindex="-1" autocomplete="off"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="grid grid-2" style="margin-top:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Full Name&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="events-name" class="input" placeholder="Full Name" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Email&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="events-email" class="input" type="email" placeholder="Email" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Phone (optional)&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="events-phone" class="input" type="tel" placeholder="Phone"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Event Date&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="events-date" class="input" type="date" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Guest Count&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="events-guests" class="input" type="number" min="1" placeholder="Guest Count" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Event Type&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;select id="events-type" class="select"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option&gt;Birthday&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option&gt;Corporate Dinner&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option&gt;Wedding / Rehearsal&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option&gt;Holiday Party&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;option&gt;Other&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label style="display:grid;gap:6px;grid-column:1/-1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="label"&gt;Details&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;textarea id="events-details" class="textarea" rows="4" placeholder="Details"&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul id="events-errors" class="error hide" style="margin-top:8px;line-height:1.6;"&gt;&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="events-submit" class="btn btn-primary" type="submit" style="margin-top:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Request Event Info <span class="s1">📨</span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div id="events-msg" class="small" style="margin-top:8px;"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- KPIs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="metrics" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="h2"&gt;Success Metrics&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p style="margin-top:6px;color:var(--text-dimmer);"&gt;Leading indicators to prove competitive gains.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-4" style="margin-top:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="display:flex;align-items:center;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(255,255,255,0.1);padding:10px;border-radius:12px;"&gt;<span class="s1">📈</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:22px;"&gt;+120&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small muted"&gt;New 5<span class="s2">★</span> Reviews in 60 Days&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="display:flex;align-items:center;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(255,255,255,0.1);padding:10px;border-radius:12px;"&gt;<span class="s1">🎥</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:22px;"&gt;4–5&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small muted"&gt;Reels per Week&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="display:flex;align-items:center;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(255,255,255,0.1);padding:10px;border-radius:12px;"&gt;<span class="s1">🎯</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:22px;"&gt;90%+&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small muted"&gt;Weekend Table Fill&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" style="display:flex;align-items:center;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="background:rgba(255,255,255,0.1);padding:10px;border-radius:12px;"&gt;<span class="s1">👥</span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:800;font-size:22px;"&gt;3–4&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small muted"&gt;Private Events / Month&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- LAUNCH --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="launch" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container fade-up"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-3" style="align-items:center;gap:18px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="grid-column:1/-1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="h3"&gt;Ready to Launch the Campaign?&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p style="margin-top:6px;color:var(--text-dim);max-width:760px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>This microsite is your playbook. Next: schedule content, lock feature drops, and launch ads.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;30-Day Calendar&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Influencer Tastings&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Ad Copy + Creative&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="pill"&gt;Priority Guest Club&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div style="display:flex;flex-direction:column;gap:8px;grid-column:1/-1;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a class="btn btn-primary" href="#home"&gt;Execute Plan&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a class="btn btn-ghost" href="#content"&gt;Build Content Engine&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- FOOTER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer class="footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container" style="display:flex;flex-direction:column;gap:12px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="font-weight:800;"&gt;The Backburner&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small muted"&gt;Hockessin, DE 19707&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;gap:14px;font-size:13px;color:var(--text-dimmer);flex-wrap:wrap;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#home"&gt;Back to top&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a id="foot-directions" target="_blank" rel="noopener"&gt;Directions&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="https://thebackburner.com/" target="_blank" rel="noopener"&gt;Reservations&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Inline JS: mode toggle, scroll-in animations, form posting --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// CONFIG (edit these)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const DEPLOY_CONFIG = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>OPENTABLE_URL: "https://thebackburner.com/",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>GOOGLE_SHEETS_WEBAPP_URL: "", // paste your Apps Script URL here</p>
+<p class="p1"><span class="Apple-converted-space">      </span>EMAIL_FORM_ENDPOINT: "",<span class="Apple-converted-space">      </span>// paste Formspree/etc here</p>
+<p class="p1"><span class="Apple-converted-space">      </span>directionsUrl: "https://www.google.com/maps/dir/?api=1&amp;destination=The%20Backburner%2C%20Hockessin%2C%20DE%2019707",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>phoneDisplay: "(302) 000-0000",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>addressDisplay: "Hockessin, DE 19707",</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Wire URLs into CTAs</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("reserve-now").href = DEPLOY_CONFIG.OPENTABLE_URL;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("reserve-2").href = DEPLOY_CONFIG.OPENTABLE_URL;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("directions-top").href = DEPLOY_CONFIG.directionsUrl;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("directions-bottom").href = DEPLOY_CONFIG.directionsUrl;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("foot-directions").href = DEPLOY_CONFIG.directionsUrl;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Schema injection</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("schema-json").textContent = JSON.stringify({</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"@context": "https://schema.org",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"@type": "Restaurant",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>name: "The Backburner",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>address: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"@type": "PostalAddress",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>addressLocality: "Hockessin",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>addressRegion: "DE",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>postalCode: "19707",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>addressCountry: "US",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>telephone: DEPLOY_CONFIG.phoneDisplay,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>servesCuisine: ["American","Fine Dining","Steak","Seafood"],</p>
+<p class="p1"><span class="Apple-converted-space">      </span>url: DEPLOY_CONFIG.OPENTABLE_URL</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Executive / Deep Dive toggle</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const PHASE_TEXT = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Executive: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>v1: "Win share from Red Fire Grill and William &amp; Mary by owning modern American craft + refined energy.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>v2: "Backburner becomes the default for date night, occasions, and business dinners in Hockessin."</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"Deep Dive": {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>v1: "Competitors occupy ‘upscale-casual American’ territory, so we steal demand by reframing choice as modern, chef-driven, and bar-forward vs. predictable classics.",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>v2: "Push high-frequency social + Google visibility, add scarcity seasonal drops, and convert into loyalty and private-event leads."</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const modeExecBtn = document.getElementById("mode-exec");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const modeDeepBtn = document.getElementById("mode-deep");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const phaseV1 = document.getElementById("phase-v1");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const phaseV2 = document.getElementById("phase-v2");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setMode(mode){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>phaseV1.textContent = PHASE_TEXT[mode].v1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>phaseV2.textContent = PHASE_TEXT[mode].v2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modeExecBtn.classList.toggle("active", mode === "Executive");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modeDeepBtn.classList.toggle("active", mode === "Deep Dive");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modeExecBtn.setAttribute("aria-selected", mode === "Executive");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>modeDeepBtn.setAttribute("aria-selected", mode === "Deep Dive");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>modeExecBtn.addEventListener("click", ()=&gt;setMode("Executive"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>modeDeepBtn.addEventListener("click", ()=&gt;setMode("Deep Dive"));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Scroll-in animations</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const observers = document.querySelectorAll(".fade-up");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const io = new IntersectionObserver((entries)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>entries.forEach(e=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>})</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, { threshold: 0.12 });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>observers.forEach(el=&gt;io.observe(el));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// POST helper (Sheets + Email)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function postToEndpoints(payload){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const reqs = [];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const controller = new AbortController();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const timeout = setTimeout(()=&gt;controller.abort(), 9000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(DEPLOY_CONFIG.GOOGLE_SHEETS_WEBAPP_URL){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>reqs.push(fetch(DEPLOY_CONFIG.GOOGLE_SHEETS_WEBAPP_URL, {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>method:"POST",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>headers:{ "Content-Type":"application/json" },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>body: JSON.stringify(payload),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>signal: controller.signal</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(DEPLOY_CONFIG.EMAIL_FORM_ENDPOINT){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>reqs.push(fetch(DEPLOY_CONFIG.EMAIL_FORM_ENDPOINT, {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>method:"POST",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>headers:{ "Content-Type":"application/json" },</p>
+<p class="p1"><span class="Apple-converted-space">            </span>body: JSON.stringify(payload),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>signal: controller.signal</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!reqs.length) throw new Error("No endpoints configured");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const results = await Promise.allSettled(reqs);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ok = results.some(r=&gt;r.status==="fulfilled" &amp;&amp; r.value.ok);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!ok) throw new Error("Submission failed");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return true;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} finally {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clearTimeout(timeout);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Priority Guest Club</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const clubEmail = document.getElementById("club-email");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const clubPhone = document.getElementById("club-phone");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const clubSubmit = document.getElementById("club-submit");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const clubMsg = document.getElementById("club-msg");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>clubSubmit.addEventListener("click", async ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clubMsg.textContent = "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const email = clubEmail.value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const phone = clubPhone.value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!email){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.textContent = "Valid email needed.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.className = "error";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clubSubmit.textContent = "Joining...";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clubSubmit.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>await postToEndpoints({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>email, phone,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>source: "Backburner Competitive Microsite — Priority Guest Club",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>submittedAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.textContent = "You’re in!";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.className = "success";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubEmail.value = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubPhone.value = "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}catch(e){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.textContent = "Could not submit. Please try again.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubMsg.className = "error";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}finally{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubSubmit.textContent = "Join the Club";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>clubSubmit.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Events Form</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ----------------------------</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ef = document.getElementById("events-form");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eName = document.getElementById("events-name");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eEmail = document.getElementById("events-email");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ePhone = document.getElementById("events-phone");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eDate = document.getElementById("events-date");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eGuests = document.getElementById("events-guests");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eType = document.getElementById("events-type");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eDetails = document.getElementById("events-details");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eWebsite = document.getElementById("events-website");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eErrors = document.getElementById("events-errors");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eMsg = document.getElementById("events-msg");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const eSubmit = document.getElementById("events-submit");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showErrors(list){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!list.length){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eErrors.classList.add("hide");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eErrors.innerHTML = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>eErrors.classList.remove("hide");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>eErrors.innerHTML = list.map(x=&gt;`&lt;li&gt;• ${x}&lt;/li&gt;`).join("");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>ef.addEventListener("submit", async (ev)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ev.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>eMsg.textContent = "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>showErrors([]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const errs = [];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!eName.value.trim()) errs.push("Full name is required.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!eEmail.value.trim()) errs.push("Email is required.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!eDate.value) errs.push("Event date is required.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const g = Number(eGuests.value);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!g || g &lt; 1) errs.push("Guest count must be at least 1.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(eWebsite.value) errs.push("Spam detected.");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(errs.length){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>showErrors(errs);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.textContent = "Fix the issues below.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.className = "error";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>eSubmit.textContent = "Sending...";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>eSubmit.disabled = true;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>await postToEndpoints({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>name: eName.value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>email: eEmail.value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>phone: ePhone.value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>date: eDate.value,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>guests: eGuests.value,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>type: eType.value,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>details: eDetails.value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>website: eWebsite.value.trim(),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>source: "Backburner Competitive Microsite — Private Events",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>submittedAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.textContent = "Thanks! We’ll reply within 1 business day.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.className = "success";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ef.reset();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}catch(e){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.textContent = "Something went wrong. Please call us.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eMsg.className = "error";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}finally{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eSubmit.textContent = "Request Event Info <span class="s1">📨</span>";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eSubmit.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
